@@ -71,8 +71,6 @@ const participants = [
 ];
  
     return (
-        <div className="flex min-h-screen w-full bg-neutral-100 font-sans text-neutral-800">
-           <Navbar/>
            <main className="flex-1 px-10 py-8">
               
             {/* Stat cards */}
@@ -117,7 +115,6 @@ const participants = [
           </div>
 
            </main>
-        </div>
     );
 }
 
