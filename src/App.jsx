@@ -11,8 +11,8 @@ function App() {
 
   return (
       <Routes>
-             <Route path="/Dashboard" element={<Routers Children={<Dashboardpage/>}/>}/>
-             <Route path="/Peserta" element={<Routers Children={<Pesertapage/>}/>}/>
+         <Route path="/Dashboard" element={<Routers Children={<Dashboardpage/>}/>}/>
+         <Route path="/Peserta" element={<Routers Children={<Pesertapage/>}/>}/>
       </Routes>
   )
 }

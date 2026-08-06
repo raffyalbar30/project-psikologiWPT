@@ -102,7 +102,7 @@ const participants = [
                   onClick={() => setFilter(f)}
                   className={`rounded-full px-4 py-1.5 text-xs font-medium transition-colors ${
                     Filter === f
-                      ? "bg-teal-950 text-white"
+                      ? "bg-teal-800 text-white"
                       : "bg-neutral-100 text-neutral-500 hover:bg-neutral-200"
                   }`}
                 >
