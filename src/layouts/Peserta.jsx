@@ -1,15 +1,22 @@
 import React, { useState } from 'react';
 import Searching from '../components/searching';
 import Table2 from '../components/table2';
+import InviteModal from '../components/toaster';
 
 
 const Peserta = () => {
     const [ Query, setQuery ] = useState(); 
     const [ Filter, setFilter ] = useState("Semua");
+    const [modalOpen, setModalOpen] = useState(false);
+
 
     return (
         <>
-
+         <div>
+            <InviteModal 
+            open={modalOpen}
+            onClose={()=> setModalOpen(false)}/>
+         </div>
         {/* Header */}
         <div className="mb-8 flex items-start justify-between">
             <div>
@@ -18,7 +25,7 @@ const Peserta = () => {
                 Kelola daftar peserta, kode akses, dan status pengerjaan test
             </p>
             </div>
-            <button className="flex items-center gap-2 rounded-lg bg-teal-800 px-5 py-3 text-sm font-medium text-white shadow-sm">
+            <button  onClick={() => setModalOpen(true)} className="flex items-center gap-2 rounded-lg bg-teal-800 px-5 py-3 text-sm font-medium text-white shadow-sm">
             + Undang Peserta
             </button>
         </div>
@@ -41,7 +48,7 @@ const Peserta = () => {
             </button>
           ))}
         </div>
-      </div>
+        </div>
 
         {/* Table */}
        <div className="overflow-hidden rounded-xl border border-neutral-200 bg-white shadow-sm">

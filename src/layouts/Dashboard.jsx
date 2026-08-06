@@ -3,7 +3,7 @@ import Navbar from '../components/navbar';
 import Table from '../components/table';
 
 const Dashboard = () => {
-const [ Filter, setFilter] = useState();
+const [ Filter, setFilter] = useState("Semua");
 
      
 const stats = [
